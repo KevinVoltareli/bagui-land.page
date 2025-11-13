@@ -1,0 +1,86 @@
+/* carrega o Tailwind v4 */
+@import "tailwindcss";
+/* plugin via CSS (v4) */
+@plugin "tailwindcss-animate";
+
+/* Tokens */
+:root {
+  --bg: #0a0a0b;
+  --muted: #6b7280;
+  --glitch: #00e5ff;
+  --glitch-2: #ff2cfb;
+  --glitch-3: #b6ff00;
+  --card: #0f1115;
+  --border: #1f2937;
+}
+
+/* Aplicação básica – pode ser @apply ou CSS puro */
+html,
+body {
+  /* v4 canonical class: */
+  @apply bg-(--bg) text-zinc-200 antialiased;
+  /* Se preferir evitar aviso do editor, comente a linha acima e use: */
+  /* background-color: var(--bg); color: rgb(228 228 231); */
+}
+
+/* Scanlines/grain */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.02),
+      rgba(255, 255, 255, 0.02) 1px,
+      transparent 2px
+    ),
+    url("/noise.png");
+  mix-blend-mode: overlay;
+  opacity: 0.25;
+}
+
+/* Glitch helpers */
+.glitch {
+  position: relative;
+  text-shadow: 0 0 3px var(--glitch);
+}
+.glitch::before,
+.glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.glitch::before {
+  transform: translate(1px, 0);
+  color: var(--glitch);
+  mix-blend-mode: screen;
+}
+.glitch::after {
+  transform: translate(-1px, 0);
+  color: var(--glitch-2);
+  mix-blend-mode: screen;
+}
+
+@keyframes jitter {
+  0%,
+  100% {
+    transform: translate(0);
+  }
+  20% {
+    transform: translateX(-1px);
+  }
+  40% {
+    transform: translateX(1px);
+  }
+  60% {
+    transform: translateY(1px);
+  }
+  80% {
+    transform: translateY(-1px);
+  }
+}
+.animate-jitter {
+  animation: jitter 120ms linear infinite;
+}
