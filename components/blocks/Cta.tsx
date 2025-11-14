@@ -1,39 +1,29 @@
 "use client";
+
 import { motion } from "motion/react";
 
 export function Cta() {
   return (
-    <section id="contato" className="py-24">
-      <div className="container mx-auto px-4">
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.45 }}
-          className="rounded-2xl bg-card border border-border p-8 md:p-10 text-center"
-        >
-          <h3 className="text-2xl md:text-3xl font-bold">
-            Pronto para deixar o “glitch” no mercado?
-          </h3>
-          <p className="mt-3 text-zinc-400">
-            Fala com a gente e montamos um mini-plano com 3 hipóteses testáveis.
-          </p>
+    <section className="py-20 border-t border-(--border) bg-(--bg)">
+      <div className="container mx-auto px-4 text-center">
+        <h2 className="text-3xl md:text-4xl font-bold">
+          Pronto pra sair da{" "}
+          <span className="text-(--glitch-2)">promessa vazia</span> e ir pro{" "}
+          <span className="text-(--glitch-3)">processo?</span>
+        </h2>
+        <p className="mt-4 max-w-xl mx-auto text-zinc-400">
+          Me conta onde você está hoje e pra onde quer ir. A gente analisa o
+          funil, monta hipóteses e te devolve um plano de ataque realista.
+        </p>
 
-          <div className="mt-6 flex items-center justify-center gap-3">
-            <a
-              className="px-5 py-3 rounded-xl bg-(--glitch) text-black font-medium shadow-neon"
-              href="#form"
-            >
-              Falar com especialista
-            </a>
-            <a
-              className="px-5 py-3 rounded-xl border border-border"
-              href="https://calendly.com/"
-            >
-              Agendar call
-            </a>
-          </div>
-        </motion.div>
+        <motion.a
+          href="#contato"
+          whileHover={{ scale: 1.06 }}
+          whileTap={{ scale: 0.96 }}
+          className="mt-8 inline-flex items-center justify-center rounded-full border-2 border-(--glitch-2) bg-(--glitch-3) px-8 py-3 text-black font-semibold shadow-[0_0_25px_rgba(57,255,20,0.7)] hover:brightness-125"
+        >
+          Quero auditar meu funil
+        </motion.a>
       </div>
     </section>
   );

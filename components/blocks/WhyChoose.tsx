@@ -19,7 +19,7 @@ export function WhyChoose() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="text-3xl md:text-4xl font-bold"
+          className="text-3xl md:text-4xl font-bold text-[var(--glitch)] drop-shadow-[0_0_6px_var(--glitch)]"
         >
           Por que a Bagui?
         </motion.h2>
@@ -32,10 +32,12 @@ export function WhyChoose() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.45, delay: i * 0.05 }}
-              className="rounded-2xl bg-card border border-border p-6"
+              className="rounded-2xl bg-card border border-[var(--glitch-3)]/20 p-6 hover:border-[var(--glitch-3)]/40 transition-colors"
             >
-              <div className="text-zinc-400 text-sm">{b.k}</div>
-              <div className="text-xl font-semibold">{b.v}</div>
+              <div className="text-[var(--glitch-2)] text-sm">{b.k}</div>
+              <div className="text-xl font-semibold text-[var(--text)]">
+                {b.v}
+              </div>
             </motion.li>
           ))}
         </ul>

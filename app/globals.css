@@ -1,29 +1,22 @@
-/* carrega o Tailwind v4 */
 @import "tailwindcss";
-/* plugin via CSS (v4) */
-@plugin "tailwindcss-animate";
 
-/* Tokens */
+/* TOKENS — cores da Bagui */
 :root {
-  --bg: #0a0a0b;
-  --muted: #6b7280;
-  --glitch: #00e5ff;
-  --glitch-2: #ff2cfb;
-  --glitch-3: #b6ff00;
-  --card: #0f1115;
-  --border: #1f2937;
+  --bg: #0a0a0b; /* fundo principal (carbon black) */
+  --text: #e5e7eb; /* texto claro */
+  --glitch: #00e5ff; /* ciano */
+  --glitch-2: #ff00c8; /* magenta */
+  --glitch-3: #39ff14; /* verde neon */
+  --card: #121315; /* cartões */
+  --border: #1f2937; /* bordas */
 }
 
-/* Aplicação básica – pode ser @apply ou CSS puro */
 html,
 body {
-  /* v4 canonical class: */
-  @apply bg-(--bg) text-zinc-200 antialiased;
-  /* Se preferir evitar aviso do editor, comente a linha acima e use: */
-  /* background-color: var(--bg); color: rgb(228 228 231); */
+  @apply bg-(--bg) text-(--text) antialiased;
 }
 
-/* Scanlines/grain */
+/* ruído + scanlines opcionais */
 body::before {
   content: "";
   position: fixed;
@@ -40,7 +33,7 @@ body::before {
   opacity: 0.25;
 }
 
-/* Glitch helpers */
+/* glitch text */
 .glitch {
   position: relative;
   text-shadow: 0 0 3px var(--glitch);
@@ -61,6 +54,17 @@ body::before {
   transform: translate(-1px, 0);
   color: var(--glitch-2);
   mix-blend-mode: screen;
+}
+
+/* neon helpers (Tailwind v4 aceita arbitrary shadow) */
+.neon-green {
+  box-shadow: 0 0 16px var(--glitch-3);
+}
+.neon-cyan {
+  box-shadow: 0 0 16px var(--glitch);
+}
+.neon-pink {
+  box-shadow: 0 0 16px var(--glitch-2);
 }
 
 @keyframes jitter {

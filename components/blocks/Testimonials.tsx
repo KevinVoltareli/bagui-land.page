@@ -36,22 +36,22 @@ export function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="text-3xl md:text-4xl font-bold"
+          className="text-3xl md:text-4xl font-bold text-[var(--glitch)] drop-shadow-[0_0_6px_var(--glitch)]"
         >
           Vozes por trás das marcas
         </motion.h2>
 
         <div className="mt-10">
-          <div className="rounded-2xl bg-card border border-border p-8 relative">
+          <div className="rounded-2xl bg-card border border-[var(--glitch)]/25 p-8 relative">
             <button
               onClick={prev}
-              className="absolute left-4 top-1/2 -translate-y-1/2 rounded-full border border-border px-3 py-2 text-sm"
+              className="absolute left-4 top-1/2 -translate-y-1/2 rounded-full border border-[var(--glitch)] px-3 py-2 text-sm hover:bg-[var(--glitch)] hover:text-black transition"
             >
               ←
             </button>
             <button
               onClick={next}
-              className="absolute right-4 top-1/2 -translate-y-1/2 rounded-full border border-border px-3 py-2 text-sm"
+              className="absolute right-4 top-1/2 -translate-y-1/2 rounded-full border border-[var(--glitch)] px-3 py-2 text-sm hover:bg-[var(--glitch)] hover:text-black transition"
             >
               →
             </button>
@@ -61,10 +61,10 @@ export function Testimonials() {
               initial={{ opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.35 }}
-              className="text-lg md:text-xl text-zinc-300"
+              className="text-lg md:text-xl text-[var(--text)] text-center"
             >
               “{active.quote}”
-              <footer className="mt-4 text-zinc-400 text-sm">
+              <footer className="mt-4 text-[var(--glitch-2)] text-sm">
                 — {active.author}
               </footer>
             </motion.blockquote>
