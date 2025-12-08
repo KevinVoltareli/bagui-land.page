@@ -19,17 +19,11 @@ export function Navbar() {
           >
             Serviços
           </a>
-          <a href="#cases" className="hover:text-(--glitch) transition-colors">
-            Cases
+          <a href="#bagui" className="hover:text-(--glitch) transition-colors">
+            Bagui
           </a>
-          <a
-            href="#depoimentos"
-            className="hover:text-(--glitch) transition-colors"
-          >
-            Depoimentos
-          </a>
-          <a href="#sobre" className="hover:text-(--glitch) transition-colors">
-            Sobre
+          <a href="#faq" className="hover:text-(--glitch) transition-colors">
+            FAQ
           </a>
         </div>
 
@@ -37,7 +31,7 @@ export function Navbar() {
           href="#contato"
           whileHover={{ scale: 1.04 }}
           whileTap={{ scale: 0.97 }}
-          className="px-4 py-2 rounded-lg bg-(--glitch) text-black font-medium shadow-[0_0_18px_rgba(0,229,255,0.6)] hover:brightness-125"
+          className="px-4 py-2 rounded-lg bg-(--glitch-bt)  text-black font-medium shadow-[0_0_18px_rgba(0,229,255,0.6)] hover:brightness-125"
         >
           Contato
         </motion.a>

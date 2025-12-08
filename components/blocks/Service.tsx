@@ -10,7 +10,9 @@ export function Services() {
         <h2 className="text-3xl md:text-4xl font-bold">
           <span className="text-zinc-400">O que a Bagui faz?</span>
           <br />
-          <span className="text-(--glitch-3)">Processo de ponta a ponta.</span>
+          <span className="text-(--glitch)">
+            Presença digital orientada a performance.
+          </span>
         </h2>
 
         <p className="mt-4 max-w-2xl text-zinc-400">
@@ -22,12 +24,12 @@ export function Services() {
           <ServiceCard
             label="SEO"
             title="SEO orientado a dados"
-            description="Auditoria, conteúdo e arquitetura pensados para ranking e conversão."
+            description="Auditoria, conteúdo e arquitetura desenhados para maximizar visibilidade e conversão."
           />
           <ServiceCard
             label="Tráfego Pago"
             title="Mídia que aprende"
-            description="Campanhas em constante teste A/B, otimizadas por CPA e LTV."
+            description="Anúncio por anúncio, a gente refina até encontrar o que realmente performa."
           />
           <ServiceCard
             label="Automações"

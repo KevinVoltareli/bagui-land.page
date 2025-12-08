@@ -14,8 +14,6 @@ export default function Page() {
       <Navbar />
       <Hero />
       <Services />
-      <Cases />
-      <Testimonials />
       <WhyChoose />
       <FAQ />
       <Cta />

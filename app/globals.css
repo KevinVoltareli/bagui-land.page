@@ -4,7 +4,10 @@
 :root {
   --bg: #0a0a0b; /* fundo principal (carbon black) */
   --text: #e5e7eb; /* texto claro */
+  --title-text: #ae496a;
   --glitch: #00e5ff; /* ciano */
+
+  --glitch-bt: #fff;
   --glitch-2: #ff00c8; /* magenta */
   --glitch-3: #39ff14; /* verde neon */
   --card: #121315; /* cartões */
@@ -35,6 +38,10 @@ body::before {
 
 /* glitch text */
 .glitch {
+  position: relative;
+  text-shadow: 0 0 10px var(--glitch);
+}
+.glitch-2 {
   position: relative;
   text-shadow: 0 0 3px var(--glitch);
 }
